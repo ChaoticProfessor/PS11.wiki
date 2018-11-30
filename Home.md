@@ -13,5 +13,10 @@ changed controller class to make controls functional - JAY
 
 changed Bullet() to make semi-functional bullets - JAY
 
+added getLives(), getScore(), and getLevel() methods to controller - JAY
+
+Modified AsteroidDestroyed() Method to add scores according to rubric scalars for asteroid points- JAY
+
+Modified initialScreen() Method to set the initial level to 1 and the initial score to 0- JAY
 
 
