@@ -19,4 +19,7 @@ Modified AsteroidDestroyed() Method to add scores according to rubric scalars fo
 
 Modified initialScreen() Method to set the initial level to 1 and the initial score to 0- JAY
 
+Modified placeDerbris() Method to be public - JAY
+
+Modified shipDestroyed() Method to generate debris - JAY
 
