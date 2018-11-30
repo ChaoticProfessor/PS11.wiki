@@ -9,9 +9,9 @@ Modified ShipDestroyed() Method to use placeDebris()- JAY
 
 Modified asteroidDestoyed() Method to asteroidDestroyed(Asteroid) method and made it so that debris is created upon destruction always, and if the asteroid creates two smaller asteroids upon destruction if it is not small - JAY
 
-changed controller class to make controls functional - JAY
+changed controller class to make controls functional - Parker
 
-changed Bullet() to make semi-functional bullets - JAY
+changed Bullet() to make semi-functional bullets - Parker
 
 added getLives(), getScore(), and getLevel() methods to controller - JAY
 
@@ -19,7 +19,13 @@ Modified AsteroidDestroyed() Method to add scores according to rubric scalars fo
 
 Modified initialScreen() Method to set the initial level to 1 and the initial score to 0- JAY
 
-Modified placeDerbris() Method to be public - JAY
+Modified placeDebris() Method to be public - JAY
 
 Modified shipDestroyed() Method to generate debris - JAY
+
+Modified keyPressed () to limit numBullets to at most 8 at one time - Parker
+
+Modified Bullet() to subtract 1 from numBullets when a bullet disappears - Parker
+
+Modified initialScreen() to make numBullets be 0 when a new game is started - Parker
 
