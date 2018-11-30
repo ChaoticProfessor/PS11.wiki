@@ -29,3 +29,5 @@ Modified Bullet() to subtract 1 from numBullets when a bullet disappears - Parke
 
 Modified initialScreen() to make numBullets be 0 when a new game is started - Parker
 
+changed Bullet() to make bullets shoot in the correct direction - Parker
+
