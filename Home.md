@@ -11,5 +11,7 @@ Modified asteroidDestoyed() Method to asteroidDestroyed(Asteroid) method and mad
 
 changed controller class to make controls functional - JAY
 
+changed Bullet() to make semi-functional bullets - JAY
+
 
 
