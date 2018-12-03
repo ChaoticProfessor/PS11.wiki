@@ -31,5 +31,7 @@ Modified initialScreen() to make numBullets be 0 when a new game is started - Pa
 
 changed Bullet() to make bullets shoot in the correct direction - Parker
 
-Modified Screen.Java to display the lives in the top left corner, and the score/level in the top right
+Modified Screen.Java to display the lives in the top left corner, and the score/level in the top right - John
+
+Modified Debris class, so that debris actually spawns where it should by making the poly.move to go to (0,0)
 
