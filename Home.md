@@ -31,3 +31,5 @@ Modified initialScreen() to make numBullets be 0 when a new game is started - Pa
 
 changed Bullet() to make bullets shoot in the correct direction - Parker
 
+Modified Screen.Java to display the lives in the top left corner, and the score/level in the top right
+
