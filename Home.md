@@ -35,3 +35,7 @@ Modified Screen.Java to display the lives in the top left corner, and the score/
 
 Modified Debris class, so that debris actually spawns where it should by making the poly.move to go to (0,0)
 
+Modified Screen.Java by using controller.getLives() instead of controller.lives, and initialized lifeOutLine
+ - Parker
+
+Modified Bullet.Java to have them dissapear after the correct amount of time
