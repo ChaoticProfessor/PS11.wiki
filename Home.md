@@ -38,4 +38,4 @@ Modified Debris class, so that debris actually spawns where it should by making 
 Modified Screen.Java by using controller.getLives() instead of controller.lives, and initialized lifeOutLine
  - Parker
 
-Modified Bullet.Java to have them dissapear after the correct amount of time
+Modified Bullet.Java to have them dissapear after the correct amount of time -Parker
