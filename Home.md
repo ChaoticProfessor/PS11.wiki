@@ -45,3 +45,5 @@ Modified Controller.Java to make the lives of the ship 3, to make the ship re-sp
 Made the basics for Alien class and made a placeAlien method(), the alien movement is sadly not perfected yet- JAY
 
 Modified Ship class to show fire- JAY
+
+Fixed issue with placeDebris for ship and alien classes -Parker
