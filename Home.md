@@ -47,3 +47,5 @@ Made the basics for Alien class and made a placeAlien method(), the alien moveme
 Modified Ship class to show fire- JAY
 
 Fixed issue with placeDebris for ship and alien classes -Parker
+
+Modified controller, bullet, and alien so that aliens respawn once they've been hit - Parker
