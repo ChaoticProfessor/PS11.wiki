@@ -43,3 +43,5 @@ Modified Bullet.Java to have them disappear after the correct amount of time -Pa
 Modified Controller.Java to make the lives of the ship 3, to make the ship re-spawn , and to fix the randomization of asteroid creation after a larger one has been destroyed
 
 Made the basics for Alien class and made a placeAlien method(), the alien movement is sadly not perfected yet- JAY
+
+Modified Ship class to show fire- JAY
