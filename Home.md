@@ -49,3 +49,8 @@ Modified Ship class to show fire- JAY
 Fixed issue with placeDebris for ship and alien classes -Parker
 
 Modified controller, bullet, and alien so that aliens respawn once they've been hit - Parker
+
+created AlienBullet class -Parker
+
+Made Aliens shoot correctly, made smaller alien faster than regular one -Parker
+
